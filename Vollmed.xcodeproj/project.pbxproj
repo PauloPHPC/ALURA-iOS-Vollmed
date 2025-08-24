@@ -1,0 +1,585 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		201303122DC284FD0049D23C /* Appointment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 201303112DC284F30049D23C /* Appointment.swift */; };
+		2013034A2DCBC1A80049D23C /* CancelAppointementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 201303492DCBC1A80049D23C /* CancelAppointementView.swift */; };
+		2013034C2DCBECCC0049D23C /* SignInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2013034B2DCBECCC0049D23C /* SignInView.swift */; };
+		2013034E2DCBF1FD0049D23C /* SignUpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2013034D2DCBF1FD0049D23C /* SignUpView.swift */; };
+		201303502DD3BF590049D23C /* TextFieldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2013034F2DD3BF590049D23C /* TextFieldView.swift */; };
+		201303522DD3CD030049D23C /* TextComponentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 201303512DD3CD030049D23C /* TextComponentView.swift */; };
+		2071ABBD2DE6217F00DDA7B8 /* SnackBarErrorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2071ABBC2DE6217F00DDA7B8 /* SnackBarErrorView.swift */; };
+		2071ABBF2DE6338300DDA7B8 /* UIApplication+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2071ABBE2DE6338300DDA7B8 /* UIApplication+.swift */; };
+		2071ABC22DE6383E00DDA7B8 /* SkeletonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2071ABC12DE6383E00DDA7B8 /* SkeletonView.swift */; };
+		2071ABC42DE63FBC00DDA7B8 /* RedactedAnimationModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2071ABC32DE63FBC00DDA7B8 /* RedactedAnimationModifier.swift */; };
+		2071E9AD2DDF92EF00664633 /* HomeEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2071E9AC2DDF92EF00664633 /* HomeEndpoint.swift */; };
+		2071E9AF2DDF956B00664633 /* HomeNetworkingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2071E9AE2DDF956B00664633 /* HomeNetworkingService.swift */; };
+		2071E9B12DDF9D2100664633 /* AuthenticationEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2071E9B02DDF9D2100664633 /* AuthenticationEndpoint.swift */; };
+		2071E9B32DDFA03100664633 /* AuthenticationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2071E9B22DDFA03100664633 /* AuthenticationService.swift */; };
+		207F19F32DDCDA590068AB36 /* Patient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207F19F22DDCDA590068AB36 /* Patient.swift */; };
+		207F19F52DDCE9930068AB36 /* Login.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207F19F42DDCE9930068AB36 /* Login.swift */; };
+		207F19F72DDCF8700068AB36 /* UserDefaultsHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207F19F62DDCF8700068AB36 /* UserDefaultsHelper.swift */; };
+		207F1A312DDE3B560068AB36 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207F1A302DDE3B560068AB36 /* KeychainHelper.swift */; };
+		207F1A342DDE42980068AB36 /* AuthenticationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207F1A332DDE42980068AB36 /* AuthenticationManager.swift */; };
+		207F1A372DDE54A10068AB36 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207F1A362DDE54A10068AB36 /* HomeViewModel.swift */; };
+		207F1A3D2DDE5FA10068AB36 /* Endpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207F1A3C2DDE5FA10068AB36 /* Endpoint.swift */; };
+		207F1A3F2DDE63DC0068AB36 /* RequestMethod.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207F1A3E2DDE63DC0068AB36 /* RequestMethod.swift */; };
+		207F1A412DDE64930068AB36 /* RequestError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207F1A402DDE64930068AB36 /* RequestError.swift */; };
+		207F1A432DDE65CD0068AB36 /* HTTPClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207F1A422DDE65CD0068AB36 /* HTTPClient.swift */; };
+		20CD26442D8C92D00013EBD3 /* ScheduleAppointmentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20CD26432D8C92D00013EBD3 /* ScheduleAppointmentView.swift */; };
+		20CD26472D8C9D790013EBD3 /* Date+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20CD26462D8C9D790013EBD3 /* Date+.swift */; };
+		20CD26492D8CA0A60013EBD3 /* ScheduleApointment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20CD26482D8CA0A60013EBD3 /* ScheduleApointment.swift */; };
+		20CD27072D948EF60013EBD3 /* MyAppointmentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20CD27062D948EF60013EBD3 /* MyAppointmentView.swift */; };
+		484BEEFD2AB0F5750033C07A /* Specialist.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484BEEFC2AB0F5750033C07A /* Specialist.swift */; };
+		484BEEFF2AB0F59D0033C07A /* WebService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484BEEFE2AB0F59D0033C07A /* WebService.swift */; };
+		484BEF012AB0F6090033C07A /* ButtonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484BEF002AB0F6090033C07A /* ButtonView.swift */; };
+		484BEF032AB0F7080033C07A /* SpecialistCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484BEF022AB0F7080033C07A /* SpecialistCardView.swift */; };
+		484BEF052AB0F7970033C07A /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484BEF042AB0F7970033C07A /* HomeView.swift */; };
+		48539DED2AB0F47C005BD7C9 /* VollmedApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48539DEC2AB0F47C005BD7C9 /* VollmedApp.swift */; };
+		48539DEF2AB0F47C005BD7C9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48539DEE2AB0F47C005BD7C9 /* ContentView.swift */; };
+		48539DF12AB0F47D005BD7C9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 48539DF02AB0F47D005BD7C9 /* Assets.xcassets */; };
+		48539DF42AB0F47D005BD7C9 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 48539DF32AB0F47D005BD7C9 /* Preview Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		201303112DC284F30049D23C /* Appointment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Appointment.swift; sourceTree = "<group>"; };
+		201303492DCBC1A80049D23C /* CancelAppointementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CancelAppointementView.swift; sourceTree = "<group>"; };
+		2013034B2DCBECCC0049D23C /* SignInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInView.swift; sourceTree = "<group>"; };
+		2013034D2DCBF1FD0049D23C /* SignUpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpView.swift; sourceTree = "<group>"; };
+		2013034F2DD3BF590049D23C /* TextFieldView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextFieldView.swift; sourceTree = "<group>"; };
+		201303512DD3CD030049D23C /* TextComponentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextComponentView.swift; sourceTree = "<group>"; };
+		2071ABBC2DE6217F00DDA7B8 /* SnackBarErrorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnackBarErrorView.swift; sourceTree = "<group>"; };
+		2071ABBE2DE6338300DDA7B8 /* UIApplication+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIApplication+.swift"; sourceTree = "<group>"; };
+		2071ABC12DE6383E00DDA7B8 /* SkeletonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkeletonView.swift; sourceTree = "<group>"; };
+		2071ABC32DE63FBC00DDA7B8 /* RedactedAnimationModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedactedAnimationModifier.swift; sourceTree = "<group>"; };
+		2071E9AC2DDF92EF00664633 /* HomeEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeEndpoint.swift; sourceTree = "<group>"; };
+		2071E9AE2DDF956B00664633 /* HomeNetworkingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeNetworkingService.swift; sourceTree = "<group>"; };
+		2071E9B02DDF9D2100664633 /* AuthenticationEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationEndpoint.swift; sourceTree = "<group>"; };
+		2071E9B22DDFA03100664633 /* AuthenticationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationService.swift; sourceTree = "<group>"; };
+		207F19F22DDCDA590068AB36 /* Patient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Patient.swift; sourceTree = "<group>"; };
+		207F19F42DDCE9930068AB36 /* Login.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Login.swift; sourceTree = "<group>"; };
+		207F19F62DDCF8700068AB36 /* UserDefaultsHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsHelper.swift; sourceTree = "<group>"; };
+		207F1A302DDE3B560068AB36 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		207F1A332DDE42980068AB36 /* AuthenticationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationManager.swift; sourceTree = "<group>"; };
+		207F1A362DDE54A10068AB36 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		207F1A3C2DDE5FA10068AB36 /* Endpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Endpoint.swift; sourceTree = "<group>"; };
+		207F1A3E2DDE63DC0068AB36 /* RequestMethod.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RequestMethod.swift; sourceTree = "<group>"; };
+		207F1A402DDE64930068AB36 /* RequestError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RequestError.swift; sourceTree = "<group>"; };
+		207F1A422DDE65CD0068AB36 /* HTTPClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPClient.swift; sourceTree = "<group>"; };
+		20CD26432D8C92D00013EBD3 /* ScheduleAppointmentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleAppointmentView.swift; sourceTree = "<group>"; };
+		20CD26462D8C9D790013EBD3 /* Date+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+.swift"; sourceTree = "<group>"; };
+		20CD26482D8CA0A60013EBD3 /* ScheduleApointment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleApointment.swift; sourceTree = "<group>"; };
+		20CD27062D948EF60013EBD3 /* MyAppointmentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyAppointmentView.swift; sourceTree = "<group>"; };
+		484BEEFC2AB0F5750033C07A /* Specialist.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Specialist.swift; sourceTree = "<group>"; };
+		484BEEFE2AB0F59D0033C07A /* WebService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebService.swift; sourceTree = "<group>"; };
+		484BEF002AB0F6090033C07A /* ButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonView.swift; sourceTree = "<group>"; };
+		484BEF022AB0F7080033C07A /* SpecialistCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpecialistCardView.swift; sourceTree = "<group>"; };
+		484BEF042AB0F7970033C07A /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		48539DE92AB0F47C005BD7C9 /* Vollmed.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Vollmed.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		48539DEC2AB0F47C005BD7C9 /* VollmedApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VollmedApp.swift; sourceTree = "<group>"; };
+		48539DEE2AB0F47C005BD7C9 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		48539DF02AB0F47D005BD7C9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		48539DF32AB0F47D005BD7C9 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		48539DE62AB0F47C005BD7C9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2071ABBB2DE6215C00DDA7B8 /* SnackBarView */ = {
+			isa = PBXGroup;
+			children = (
+				2071ABBC2DE6217F00DDA7B8 /* SnackBarErrorView.swift */,
+			);
+			path = SnackBarView;
+			sourceTree = "<group>";
+		};
+		2071ABC02DE637EE00DDA7B8 /* Skeleton */ = {
+			isa = PBXGroup;
+			children = (
+				2071ABC12DE6383E00DDA7B8 /* SkeletonView.swift */,
+			);
+			path = Skeleton;
+			sourceTree = "<group>";
+		};
+		207F1A322DDE426E0068AB36 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				207F1A332DDE42980068AB36 /* AuthenticationManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		207F1A352DDE54780068AB36 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				207F1A362DDE54A10068AB36 /* HomeViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		207F1A382DDE5CAB0068AB36 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				207F1A392DDE5CDA0068AB36 /* Base */,
+				207F1A3A2DDE5CE70068AB36 /* Endpoints */,
+				207F1A3B2DDE5CF00068AB36 /* Services */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		207F1A392DDE5CDA0068AB36 /* Base */ = {
+			isa = PBXGroup;
+			children = (
+				207F1A3C2DDE5FA10068AB36 /* Endpoint.swift */,
+				207F1A3E2DDE63DC0068AB36 /* RequestMethod.swift */,
+				207F1A402DDE64930068AB36 /* RequestError.swift */,
+				207F1A422DDE65CD0068AB36 /* HTTPClient.swift */,
+			);
+			path = Base;
+			sourceTree = "<group>";
+		};
+		207F1A3A2DDE5CE70068AB36 /* Endpoints */ = {
+			isa = PBXGroup;
+			children = (
+				2071E9AC2DDF92EF00664633 /* HomeEndpoint.swift */,
+				2071E9B02DDF9D2100664633 /* AuthenticationEndpoint.swift */,
+			);
+			path = Endpoints;
+			sourceTree = "<group>";
+		};
+		207F1A3B2DDE5CF00068AB36 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2071E9AE2DDF956B00664633 /* HomeNetworkingService.swift */,
+				2071E9B22DDFA03100664633 /* AuthenticationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		20CD26452D8C9D540013EBD3 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				20CD26462D8C9D790013EBD3 /* Date+.swift */,
+				2071ABBE2DE6338300DDA7B8 /* UIApplication+.swift */,
+				2071ABC32DE63FBC00DDA7B8 /* RedactedAnimationModifier.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		484BEEF82AB0F55F0033C07A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2071ABBB2DE6215C00DDA7B8 /* SnackBarView */,
+				2071ABC02DE637EE00DDA7B8 /* Skeleton */,
+				484BEEF92AB0F5630033C07A /* Components */,
+				484BEF042AB0F7970033C07A /* HomeView.swift */,
+				20CD26432D8C92D00013EBD3 /* ScheduleAppointmentView.swift */,
+				20CD27062D948EF60013EBD3 /* MyAppointmentView.swift */,
+				201303492DCBC1A80049D23C /* CancelAppointementView.swift */,
+				2013034B2DCBECCC0049D23C /* SignInView.swift */,
+				2013034D2DCBF1FD0049D23C /* SignUpView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		484BEEF92AB0F5630033C07A /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				484BEF002AB0F6090033C07A /* ButtonView.swift */,
+				484BEF022AB0F7080033C07A /* SpecialistCardView.swift */,
+				2013034F2DD3BF590049D23C /* TextFieldView.swift */,
+				201303512DD3CD030049D23C /* TextComponentView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		484BEEFA2AB0F5680033C07A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				201303112DC284F30049D23C /* Appointment.swift */,
+				484BEEFC2AB0F5750033C07A /* Specialist.swift */,
+				20CD26482D8CA0A60013EBD3 /* ScheduleApointment.swift */,
+				207F19F22DDCDA590068AB36 /* Patient.swift */,
+				207F19F42DDCE9930068AB36 /* Login.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		484BEEFB2AB0F56C0033C07A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				484BEEFE2AB0F59D0033C07A /* WebService.swift */,
+				207F19F62DDCF8700068AB36 /* UserDefaultsHelper.swift */,
+				207F1A302DDE3B560068AB36 /* KeychainHelper.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		48539DE02AB0F47C005BD7C9 = {
+			isa = PBXGroup;
+			children = (
+				48539DEB2AB0F47C005BD7C9 /* Vollmed */,
+				48539DEA2AB0F47C005BD7C9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		48539DEA2AB0F47C005BD7C9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				48539DE92AB0F47C005BD7C9 /* Vollmed.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		48539DEB2AB0F47C005BD7C9 /* Vollmed */ = {
+			isa = PBXGroup;
+			children = (
+				207F1A322DDE426E0068AB36 /* Managers */,
+				20CD26452D8C9D540013EBD3 /* Extensions */,
+				207F1A352DDE54780068AB36 /* ViewModels */,
+				484BEEFB2AB0F56C0033C07A /* Services */,
+				484BEEFA2AB0F5680033C07A /* Models */,
+				207F1A382DDE5CAB0068AB36 /* Networking */,
+				484BEEF82AB0F55F0033C07A /* Views */,
+				48539DEC2AB0F47C005BD7C9 /* VollmedApp.swift */,
+				48539DEE2AB0F47C005BD7C9 /* ContentView.swift */,
+				48539DF02AB0F47D005BD7C9 /* Assets.xcassets */,
+				48539DF22AB0F47D005BD7C9 /* Preview Content */,
+			);
+			path = Vollmed;
+			sourceTree = "<group>";
+		};
+		48539DF22AB0F47D005BD7C9 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				48539DF32AB0F47D005BD7C9 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		48539DE82AB0F47C005BD7C9 /* Vollmed */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 48539DF72AB0F47D005BD7C9 /* Build configuration list for PBXNativeTarget "Vollmed" */;
+			buildPhases = (
+				48539DE52AB0F47C005BD7C9 /* Sources */,
+				48539DE62AB0F47C005BD7C9 /* Frameworks */,
+				48539DE72AB0F47C005BD7C9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Vollmed;
+			productName = Vollmed;
+			productReference = 48539DE92AB0F47C005BD7C9 /* Vollmed.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		48539DE12AB0F47C005BD7C9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					48539DE82AB0F47C005BD7C9 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 48539DE42AB0F47C005BD7C9 /* Build configuration list for PBXProject "Vollmed" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 48539DE02AB0F47C005BD7C9;
+			productRefGroup = 48539DEA2AB0F47C005BD7C9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				48539DE82AB0F47C005BD7C9 /* Vollmed */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		48539DE72AB0F47C005BD7C9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				48539DF42AB0F47D005BD7C9 /* Preview Assets.xcassets in Resources */,
+				48539DF12AB0F47D005BD7C9 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		48539DE52AB0F47C005BD7C9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2071E9AF2DDF956B00664633 /* HomeNetworkingService.swift in Sources */,
+				2013034A2DCBC1A80049D23C /* CancelAppointementView.swift in Sources */,
+				2013034E2DCBF1FD0049D23C /* SignUpView.swift in Sources */,
+				201303502DD3BF590049D23C /* TextFieldView.swift in Sources */,
+				207F1A3F2DDE63DC0068AB36 /* RequestMethod.swift in Sources */,
+				2071ABC22DE6383E00DDA7B8 /* SkeletonView.swift in Sources */,
+				20CD26472D8C9D790013EBD3 /* Date+.swift in Sources */,
+				207F1A432DDE65CD0068AB36 /* HTTPClient.swift in Sources */,
+				207F1A312DDE3B560068AB36 /* KeychainHelper.swift in Sources */,
+				2071ABBF2DE6338300DDA7B8 /* UIApplication+.swift in Sources */,
+				207F1A372DDE54A10068AB36 /* HomeViewModel.swift in Sources */,
+				48539DEF2AB0F47C005BD7C9 /* ContentView.swift in Sources */,
+				2071E9B12DDF9D2100664633 /* AuthenticationEndpoint.swift in Sources */,
+				484BEF052AB0F7970033C07A /* HomeView.swift in Sources */,
+				484BEEFD2AB0F5750033C07A /* Specialist.swift in Sources */,
+				484BEF012AB0F6090033C07A /* ButtonView.swift in Sources */,
+				207F1A3D2DDE5FA10068AB36 /* Endpoint.swift in Sources */,
+				2071ABC42DE63FBC00DDA7B8 /* RedactedAnimationModifier.swift in Sources */,
+				201303522DD3CD030049D23C /* TextComponentView.swift in Sources */,
+				20CD27072D948EF60013EBD3 /* MyAppointmentView.swift in Sources */,
+				207F19F72DDCF8700068AB36 /* UserDefaultsHelper.swift in Sources */,
+				484BEF032AB0F7080033C07A /* SpecialistCardView.swift in Sources */,
+				207F1A342DDE42980068AB36 /* AuthenticationManager.swift in Sources */,
+				207F19F32DDCDA590068AB36 /* Patient.swift in Sources */,
+				2013034C2DCBECCC0049D23C /* SignInView.swift in Sources */,
+				207F19F52DDCE9930068AB36 /* Login.swift in Sources */,
+				201303122DC284FD0049D23C /* Appointment.swift in Sources */,
+				484BEEFF2AB0F59D0033C07A /* WebService.swift in Sources */,
+				2071E9B32DDFA03100664633 /* AuthenticationService.swift in Sources */,
+				2071E9AD2DDF92EF00664633 /* HomeEndpoint.swift in Sources */,
+				207F1A412DDE64930068AB36 /* RequestError.swift in Sources */,
+				2071ABBD2DE6217F00DDA7B8 /* SnackBarErrorView.swift in Sources */,
+				48539DED2AB0F47C005BD7C9 /* VollmedApp.swift in Sources */,
+				20CD26442D8C92D00013EBD3 /* ScheduleAppointmentView.swift in Sources */,
+				20CD26492D8CA0A60013EBD3 /* ScheduleApointment.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		48539DF52AB0F47D005BD7C9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		48539DF62AB0F47D005BD7C9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		48539DF82AB0F47D005BD7C9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Vollmed/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.giovannamoeller.Vollmed;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		48539DF92AB0F47D005BD7C9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Vollmed/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.giovannamoeller.Vollmed;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		48539DE42AB0F47C005BD7C9 /* Build configuration list for PBXProject "Vollmed" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				48539DF52AB0F47D005BD7C9 /* Debug */,
+				48539DF62AB0F47D005BD7C9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		48539DF72AB0F47D005BD7C9 /* Build configuration list for PBXNativeTarget "Vollmed" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				48539DF82AB0F47D005BD7C9 /* Debug */,
+				48539DF92AB0F47D005BD7C9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 48539DE12AB0F47C005BD7C9 /* Project object */;
+}
